@@ -83,11 +83,13 @@ My Project is a Content Type which creates a relation between one Project and on
     * Suggestions to other Students (Text field)
     * Rated (1-5 stars) 
 More may be defined at a later stage
+
 ###2.4.3. Taxonomy
 Taxonomy is a drupal-way of dealing with several categories and is very useful in sorting, filtering, searching
 The following Taxonomies will be used:
 * Badge (Maker, Storyteller, Gamer)
 * Difficulty Level
+
 ###2.4.4 Pages (aim, layout, content, wireframes)
 See also File <<Website Concept_Botanic&Organic.pdf >> by Nodira S.
 * Start Page
@@ -119,8 +121,12 @@ Admins see at a glance all new avatars and can replace those that are not suitab
 ###2.4.5 Search / search results
 Search Filters: badge, difficulty
 Sort order: Most popular, best rated
+
 ###2.4.6 Blocks / Views
-Connection with social networks 
+Connection with social networks
+
 ###2.4.7 SEO / Google Analytics
 Installation of relevant modules. Keywords must be provided for metatags
+
+
 
