@@ -17,24 +17,19 @@ Gamer (games/ serious games)
 For each project type the users can gather Badges and change Levels.
 ##1.4. Projects
 Teachers (Content Providers: CPs onwards) can create projects. They have a descriptive title, belong to a certain project type, and have a difficulty level. The teacher defines the appropriate ages, whether or not parental supervision is required and uploads instructions as pdf and images, etc.
-1.5. Gamification
+##1.5. Gamification
 For each accomplished project and depending on the skills required for finishing it, each student gets a badge/some points. When certain points are achieved, the user can reach a new level. The more points a user has, the more difficult it gets to reach the next level. The algorithm for calculating the points will still be defined.
 
 #2. Technical Specification
 ##2.1 CMS Software
 The chosen CMS platform will be Drupal
 Drupal is Open Source. The custom code developed for this project will be made available on GitHub. 
-TBD: a drupal distribution for easy download and installation of the platform (?)
+TBD: a drupal distribution for easy download and installation of the platform.
 Languages -> Greek (for the time being)
 ##2.2 Hosting
 In terms of competence and response speed fusioned.net can be recommended.
-The following offer would be suitable: “Standard Enterprise Hosting”, see
-https://www.fusioned.net/enterprise-hosting.php . since 3 domains can be used.
-The offer includes a “Free Comodo Positive SSL certificate”. We must investigate if
-a higher level certificate may be necessary.
-CloudFlare (website accelerator, Content Delivery Network) is also included in the
-offer. Backups can take place every 4 hours (R1Soft)
-Domain Name not known yet.
+The following offer would be suitable: “Standard Enterprise Hosting”, see https://www.fusioned.net/enterprise-hosting.php . since 3 domains can be used. The offer includes a “Free Comodo Positive SSL certificate”. We must investigate if a higher level certificate may be necessary. CloudFlare (website accelerator, Content Delivery Network) is also included in the offer. Backups can take place every 4 hours (R1Soft)
+
 ##2.3 Operational Management / Installation
 Drupal7 core will be installed with all necessary module and theme files.
 The setup of the email server for handling mails will be included.
