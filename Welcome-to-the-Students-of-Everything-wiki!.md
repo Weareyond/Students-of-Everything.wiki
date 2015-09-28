@@ -1,4 +1,3 @@
-Welcome to the Students-of-Everything wiki!
 
 Students of Everything
 Technical Concept 
