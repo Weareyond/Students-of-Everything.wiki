@@ -56,32 +56,32 @@ We will have the following Content Types
 * Project
 Project is the Content Type that contains all information related to a Project submitted by a CP and has the following fields:
     * Title
-2. Short Description
-3. Materials needed
-4 Instructions
-5 Suitable for ages
-6 Parental presence necessary
-7 Photos
-8 Video links
-9 Uploaded files
-10 (download instructions as pdf only for subscribed - makes sense?)
-11 Points to be earned?
-12 Taxonomy: Difficulty
-13 Taxonomy: Badge (Maker, Storyteller, Gamer)
-14 State (Draft, Pending, Online)
-15 Like Flag (1-to-N)
-16 ToDo Flag (1-to-N)
-17 Rated (1-5 stars)
+    * Short Description
+    * Materials needed
+    * Instructions
+    * Suitable for ages
+    * Parental presence necessary
+    * Photos
+    * Video links
+    * Uploaded files
+    * (download instructions as pdf only for subscribed)
+    * Points to be earned?
+    * Taxonomy: Difficulty
+    * Taxonomy: Badge (Maker, Storyteller, Gamer)
+    * State (Draft, Pending, Online)
+    * Like Flag (1-to-N)
+    * ToDo Flag (1-to-N)
+    * Rated (1-5 stars)
 
-*My Project
+* My Project
 My Project is a Content Type which creates a relation between one Project and one Student, contains details on the work the student has done on the project and has the following fields
-1 Student Photo from his/her own implementation
-2 Original Project (reference to Project)
-3 What I Learned (Text field)
-4 What I Liked (Text field)
-5 Difficulties (Text field)
-6 Suggestions to other Students (Text field)
-7 Rated (1-5 stars) 
+    * Student Photo from his/her own implementation
+    * Original Project (reference to Project)
+    * What I Learned (Text field)
+    * What I Liked (Text field)
+    * Difficulties (Text field)
+    * Suggestions to other Students (Text field)
+    * Rated (1-5 stars) 
 More may be defined at a later stage
 ###2.4.3. Taxonomy
 Taxonomy is a drupal-way of dealing with several categories and is very useful in sorting, filtering, searching
@@ -91,30 +91,30 @@ The following Taxonomies will be used:
 ###2.4.4 Pages (aim, layout, content, wireframes)
 See also File <<Website Concept_Botanic&Organic.pdf >> by Nodira S.
 * Start Page
-1 Big Image on top
-2 About (1-2 lines)
-3 Login
-4 Some Projects
-5 On the footer of the homepage: links to information on the company
+    * Big Image on top
+    * About (1-2 lines)
+    * Login
+    * Some Projects
+    * On the footer of the homepage: links to information on the company
 
-1 Project page
+* Project page
 Contains list of available Projects. Users can set filters to speed up search process and sort projects.
-2 Project detail page
-Project title, description etc
-Photos, video links, pdf files
-Like, add to your todo list, download instructions
-You may also like: selection of other projects
-3 User Profile
+* Project detail page
+    * Project title, description etc
+    * Photos, video links, pdf files
+    * Like, add to your todo list, download instructions
+    * You may also like: selection of other projects
+* User Profile
 All contain a widget with the avatar and some extra info (wall of fame, etc)
 For CPs: Online projects, Pending Projects, Draft Projects
 For Students: ToDo-Doing Projects, Finished Projects
-4 Page not found
+* Page not found
 Message Page not found + proposals for projects
-5 Project moderation queue
+* Project moderation queue
 Admins see at a glance all projects that are in the “pending” state and can put them “online” or send them back to the author (add a comment visible only by the author would be the quickest solution) then they get the state “draft” again
-6 Avatar moderation queue
+* Avatar moderation queue
 Admins see at a glance all new avatars and can replace those that are not suitable (eg face shown) and send them back to the user
-7 Other pages : About, Contact us, FAQs, etc
+* Other pages : About, Contact us, FAQs, etc
 
 ###2.4.5 Search / search results
 Search Filters: badge, difficulty
