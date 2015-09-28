@@ -55,9 +55,7 @@ Users have the following fields:
 We will have the following Content Types
 * Project
 Project is the Content Type that contains all information related to a Project submitted by a CP and has the following fields:
-1Title
-2 Short Description
-3 Materials needed
+1 Title Short Description Materials needed
 4 Instructions
 5 Suitable for ages
 6 Parental presence necessary
