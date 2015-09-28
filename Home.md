@@ -43,16 +43,17 @@ Users have the following fields:
 * Full Name (only CPs)
 * Username
 * Password & password confirmation
-*(Parent) Email
-*(Parent Approval)
-*Year of Birth (only Students) 
-*Avatar (Students pick from 3 predefined, CPs photo upload)
-*Role (Parent, A’, B’, C’ education degree teacher, Institution)
-*Score (Students)
-*Level (Students)
+* (Parent) Email
+* (Parent Approval)
+* Year of Birth (only Students) 
+* Avatar (Students pick from 3 predefined, CPs photo upload)
+* Role (Parent, A’, B’, C’ education degree teacher, Institution)
+* Score (Students)
+* Level (Students)
+
 ###2.4.2 Content Types / Fields
 We will have the following Content Types
-*Project
+* Project
 Project is the Content Type that contains all information related to a Project submitted by a CP and has the following fields:
 1 Title
 2 Short Description
