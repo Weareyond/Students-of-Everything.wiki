@@ -1,7 +1,7 @@
 
 #Students of Everything Wording
 ##Homepage
-1 Menu
+* Menu
     * Αρχική
     * Θεματικές
     * Συχνές Ερωτησεις
