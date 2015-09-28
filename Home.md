@@ -40,9 +40,9 @@ The code must be made available on GitHub
 ###2.4.1 Users
 We have two kinds of users: Content Providers and Students
 Users have the following fields:
-*Full Name (only CPs)
-*Username
-*Password & password confirmation
+* Full Name (only CPs)
+* Username
+* Password & password confirmation
 *(Parent) Email
 *(Parent Approval)
 *Year of Birth (only Students) 
