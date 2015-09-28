@@ -3,6 +3,7 @@
 ##Consultants:
 * [Information Action Saferinternet.gr](http://www.saferinternet.gr/)
 * [Electronic Crime Dept. of Greece](http://www.astynomia.gr/index.php?option=ozo_content&perform=view&id=8194&Itemid=378&lang)
+
 ##Results
 There is no Framework or Best Practice currently in terms of prevention. In lack of prevention framework the system works with tracking back to the intruder/abuser. For this reason we came up with a structure that would guarantee the safety of personal info of under aged users. Additionally, in collaboration with the Electronic Crime Dept. we will propose through Students of Everything a Best Practice to be made available as recommendation for similar projects/platforms.
 
