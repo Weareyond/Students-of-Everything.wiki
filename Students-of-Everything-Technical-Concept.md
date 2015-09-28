@@ -1,7 +1,4 @@
 
-Students of Everything
-Technical Concept 
-
 #1. Requirements Analysis
 ##1.1 Evaluation of similar sites
 Similar Site: https://diy.org/  
